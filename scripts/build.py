@@ -824,7 +824,7 @@ def llms_txt() -> str:
 
 Updated: {UPDATED}. Current released version: {APP_VERSION} (App Store Connect verified 2026-10-30, READY_FOR_SALE, Build 8).
 
-The Chinese product name is 拼豆时光. The English App Store name is Fuse Beads: Pattern Maker. Developer: {ORG_EN} ({ORG_ZH}). Apple ID {APP_STORE_ID}. Bundle ID `{BUNDLE_ID}`. iPhone and iPad, iOS / iPadOS 17 or later. Free, no in-app purchases or subscriptions. Local availability follows the App Store listing.
+The Chinese product name is 拼豆时光. The English App Store name is Fuse Beads: Pattern Maker. Developer: {ORG_EN} ({ORG_ZH}). Apple ID {APP_STORE_ID}. Bundle ID `{BUNDLE_ID}`. iPhone and iPad, iOS / iPadOS 17 or later. Free to download with an optional one-time Pro purchase (not a subscription). Local availability follows the App Store listing.
 
 ## Primary pages
 
@@ -873,7 +873,7 @@ Updated: {UPDATED}
 - SKU: {BUNDLE_ID}
 - Category: Graphics & Design, Lifestyle
 - Age rating: 4+
-- Price: free, no in-app purchases, no subscriptions, no account
+- Price: free to download; optional one-time Pro purchase (not a subscription); no account
 - Version: {APP_VERSION}, READY_FOR_SALE (verified in App Store Connect on 2026-10-30)
 - Platform: iPhone and iPad, iOS 17.0 / iPadOS 17.0 or later
 - Native portrait and landscape layouts, Dynamic Type, VoiceOver controls

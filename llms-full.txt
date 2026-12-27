@@ -1,6 +1,6 @@
 # Fuse Beads / 拼豆时光: citation file
 
-Updated: 2026-10-30
+Updated: 2026-12-27
 
 ## Identity
 
@@ -14,7 +14,7 @@ Updated: 2026-10-30
 - SKU: com.weizhichao.beadday
 - Category: Graphics & Design, Lifestyle
 - Age rating: 4+
-- Price: free, no in-app purchases, no subscriptions, no account
+- Price: free to download; optional one-time Pro purchase (not a subscription); no account
 - Version: 1.1.2, READY_FOR_SALE (verified in App Store Connect on 2026-10-30)
 - Platform: iPhone and iPad, iOS 17.0 / iPadOS 17.0 or later
 - Native portrait and landscape layouts, Dynamic Type, VoiceOver controls
@@ -148,7 +148,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/support/#faq-12
 
 ### 应用是免费的吗？
 
-是。拼豆时光在 App Store 免费提供，没有内购、订阅或账号。打开即可制作。
+是。拼豆时光可免费下载；进阶功能可一次性购买 Pro 永久解锁，不是订阅，也无需账号。打开即可制作。
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/support/#faq-13
 
@@ -184,7 +184,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/support/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/privacy/
 
-最近更新日期：2026年10月30日。本次补充 iPhone / iPad、生成偏好、临时导出文件、系统备份及网站托管与邮件支持的说明。
+最近更新日期：2026年12月27日。本次补充 Pro 内购与付款由 Apple 处理的说明。
 
 ### 我们收集什么
 
@@ -224,7 +224,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/privacy/#children
 
 ### 第三方与服务端
 
-App 没有第三方运行时 SDK，不连接开发者业务服务器。背景移除使用 Apple Vision 在设备上完成。公开网站托管于 GitHub Pages；提供页面服务时，托管方可能处理 IP 地址和基本请求日志等访问数据，具体依其隐私说明。网站自身不添加分析或广告脚本。邮件由相关邮箱服务商处理。
+App 没有第三方运行时 SDK，不连接开发者业务服务器。背景移除使用 Apple Vision 在设备上完成。公开网站托管于 GitHub Pages；提供页面服务时，托管方可能处理 IP 地址和基本请求日志等访问数据，具体依其隐私说明。网站自身不添加分析或广告脚本。邮件由相关邮箱服务商处理。 Pro — 一次购买 · 不是订阅. 付款由 Apple 处理，开发者不会接触你的支付信息。
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/privacy/#third
 
@@ -317,7 +317,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/en/#faq-12
 
 ### Is the app free?
 
-Yes. Fuse Beads is free on the App Store. There are no in-app purchases, subscriptions, or accounts. Open it and start a board.
+Yes. Fuse Beads is free to download. An optional one-time Pro purchase unlocks advanced features permanently — no subscription and no account required. Open it and start a board.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/en/#faq-13
 
@@ -353,7 +353,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/en/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/en/privacy/
 
-Last updated: 30 October 2026. Clarifies iPhone / iPad support, saved generation preferences, temporary exports, system backups, website hosting, and email support.
+Last updated: 27 December 2026. Adds a note that the optional one-time Pro purchase and payment are handled by Apple.
 
 ### What we collect
 
@@ -393,7 +393,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/en/privacy/#childr
 
 ### Third parties and servers
 
-The app has no third-party runtime SDK and does not contact a developer backend. Background removal uses Apple Vision on the device. GitHub Pages hosts this website; its provider may process IP addresses and basic request logs to serve pages, under its own privacy statement. The website adds no analytics or ad scripts. Relevant email providers process support messages.
+The app has no third-party runtime SDK and does not contact a developer backend. Background removal uses Apple Vision on the device. GitHub Pages hosts this website; its provider may process IP addresses and basic request logs to serve pages, under its own privacy statement. The website adds no analytics or ad scripts. Relevant email providers process support messages. Pro — One-time purchase · Not a subscription. Payment is handled by Apple. We never receive your payment details.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/en/privacy/#third
 
@@ -486,7 +486,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/zh-Hant/#faq-12
 
 ### App 是免費的嗎？
 
-是。拼豆時光在 App Store 免費提供，沒有內購、訂閱或帳號。打開即可製作。
+是。拼豆時光可免費下載；進階功能可一次購買 Pro 永久解鎖，不是訂閱，也無需帳號。打開即可製作。
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/zh-Hant/#faq-13
 
@@ -522,7 +522,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/zh-Hant/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/zh-Hant/privacy/
 
-最近更新日期：2026年10月30日。本次補充 iPhone / iPad、產生偏好、暫存匯出、系統備份、網站託管與郵件支援說明。
+最近更新日期：2026年12月27日。本次補充 Pro 內購與付款由 Apple 處理的說明。
 
 ### 我們收集什麼
 
@@ -562,7 +562,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/zh-Hant/privacy/#c
 
 ### 第三方與伺服器
 
-App 沒有第三方執行期 SDK，不連接開發者業務伺服器。背景移除使用 Apple Vision 在本機完成。網站託管於 GitHub Pages；託管方提供網頁時可能處理 IP 位址與基本請求紀錄，依其隱私說明辦理。網站自身不加入分析或廣告腳本。郵件由相關信箱服務商處理。
+App 沒有第三方執行期 SDK，不連接開發者業務伺服器。背景移除使用 Apple Vision 在本機完成。網站託管於 GitHub Pages；託管方提供網頁時可能處理 IP 位址與基本請求紀錄，依其隱私說明辦理。網站自身不加入分析或廣告腳本。郵件由相關信箱服務商處理。 Pro — 一次購買 · 不是訂閱. 付款由 Apple 處理，開發者不會接觸你的付款資訊。
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/zh-Hant/privacy/#third
 
@@ -655,7 +655,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/ja/#faq-12
 
 ### 無料ですか？
 
-無料です。App Storeで無料提供し、アプリ内課金、サブスクリプション、アカウントはありません。開けば作れます。
+はい。Fuse Beadsは無料でダウンロードできます。Proは一度の購入で永久に使える任意の買い切りで、サブスクリプションもアカウントも不要です。開けばすぐに作れます。
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/ja/#faq-13
 
@@ -691,7 +691,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/ja/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/ja/privacy/
 
-最終更新：2026年10月30日。iPhone・iPad、生成設定、一時書き出し、システムバックアップ、サイトのホスティングとメールサポートについて補足しました。
+最終更新日：2026年12月27日。Pro の任意の買い切り購入と支払いが Apple により処理されることを追記しました。
 
 ### 収集するもの
 
@@ -731,7 +731,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/ja/privacy/#childr
 
 ### 第三者とサーバー
 
-アプリにサードパーティ製実行SDKはなく、開発者のバックエンドに接続しません。背景除去には端末内のApple Visionを使います。サイトはGitHub Pagesにホストされ、提供者がページ配信のためにIPアドレスや基本的なリクエストログを、そのプライバシー説明に従い処理する場合があります。サイト独自の分析・広告スクリプトはありません。メールは関連するメール事業者が処理します。
+アプリにサードパーティ製実行SDKはなく、開発者のバックエンドに接続しません。背景除去には端末内のApple Visionを使います。サイトはGitHub Pagesにホストされ、提供者がページ配信のためにIPアドレスや基本的なリクエストログを、そのプライバシー説明に従い処理する場合があります。サイト独自の分析・広告スクリプトはありません。メールは関連するメール事業者が処理します。 Pro — 買い切り · サブスクリプションではありません. 支払いは Apple が処理し、開発者は支払い情報を受け取りません。
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/ja/privacy/#third
 
@@ -824,7 +824,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/ko/#faq-12
 
 ### 앱이 무료인가요?
 
-그렇습니다. App Store에서 무료이며 인앱 결제, 구독, 계정이 없습니다. 열면 만들 수 있습니다.
+네. Fuse Beads는 무료로 다운로드할 수 있습니다. Pro는 선택적 1회 구매로 영구적으로 잠금 해제되며, 구독이나 계정이 필요 없습니다. 열면 바로 만들 수 있습니다.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/ko/#faq-13
 
@@ -860,7 +860,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/ko/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/ko/privacy/
 
-최근 업데이트: 2026년 10월 30일. iPhone·iPad, 생성 설정, 임시 내보내기, 시스템 백업, 웹 호스팅과 이메일 지원 설명을 보완했습니다.
+최종 업데이트: 2026년 12월 27일. 선택적 Pro 1회 구매와 결제가 Apple에서 처리된다는 내용을 추가했습니다.
 
 ### 무엇을 수집하는가
 
@@ -900,7 +900,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/ko/privacy/#childr
 
 ### 제3자와 서버
 
-앱에는 타사 런타임 SDK가 없으며 개발자 서버에 연결하지 않습니다. 배경 제거는 기기의 Apple Vision을 사용합니다. 웹사이트는 GitHub Pages에서 호스팅하며 제공자는 페이지 제공을 위해 IP 주소와 기본 요청 로그를 자체 개인정보 설명에 따라 처리할 수 있습니다. 웹사이트는 분석이나 광고 스크립트를 추가하지 않습니다. 이메일은 관련 메일 제공자가 처리합니다.
+앱에는 타사 런타임 SDK가 없으며 개발자 서버에 연결하지 않습니다. 배경 제거는 기기의 Apple Vision을 사용합니다. 웹사이트는 GitHub Pages에서 호스팅하며 제공자는 페이지 제공을 위해 IP 주소와 기본 요청 로그를 자체 개인정보 설명에 따라 처리할 수 있습니다. 웹사이트는 분석이나 광고 스크립트를 추가하지 않습니다. 이메일은 관련 메일 제공자가 처리합니다. Pro — 일회성 구매 · 구독 아님. 결제는 Apple이 처리하며 개발자는 결제 정보를 받지 않습니다.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/ko/privacy/#third
 
@@ -993,7 +993,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/es/#faq-12
 
 ### ¿Es gratis?
 
-Sí. Gratis en el App Store, sin compras, suscripciones ni cuentas. Ábrela y empieza.
+Sí. Fuse Beads se descarga gratis en el App Store. Una compra única opcional desbloquea Pro para siempre, sin suscripción ni cuenta. Ábrela y empieza.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/es/#faq-13
 
@@ -1029,7 +1029,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/es/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/es/privacy/
 
-Última actualización: 30 de octubre de 2026. Se aclaran iPhone/iPad, preferencias locales, copias del sistema, archivos temporales y alojamiento web.
+Última actualización: 27 de diciembre de 2026. Se añade que la compra única opcional de Pro y el pago los gestiona Apple.
 
 ### Qué recopilamos
 
@@ -1069,7 +1069,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/es/privacy/#childr
 
 ### Terceros y servidores
 
-La app no incluye SDK de terceros en tiempo de ejecución ni contacta con un servidor del desarrollador. Vision procesa las imágenes en el dispositivo. El sitio se aloja en GitHub Pages; GitHub puede tratar direcciones IP y registros básicos de solicitudes para prestar el alojamiento. El sitio no utiliza scripts de análisis, anuncios o seguimiento, formularios ni cookies. Los proveedores de correo implicados procesan los mensajes.
+La app no incluye SDK de terceros en tiempo de ejecución ni contacta con un servidor del desarrollador. Vision procesa las imágenes en el dispositivo. El sitio se aloja en GitHub Pages; GitHub puede tratar direcciones IP y registros básicos de solicitudes para prestar el alojamiento. El sitio no utiliza scripts de análisis, anuncios o seguimiento, formularios ni cookies. Los proveedores de correo implicados procesan los mensajes. Pro — Compra única · No es una suscripción. El pago lo gestiona Apple. Nunca recibimos tus datos de pago.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/es/privacy/#third
 
@@ -1162,7 +1162,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/fr/#faq-12
 
 ### L’appli est-elle gratuite ?
 
-Oui. Gratuite sur l’App Store, sans achats intégrés, abonnement ni compte. Ouvrez et commencez.
+Oui. Fuse Beads est gratuite sur l’App Store. Un achat unique optionnel débloque Pro pour toujours, sans abonnement ni compte. Ouvrez et commencez.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/fr/#faq-13
 
@@ -1198,7 +1198,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/fr/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/fr/privacy/
 
-Dernière mise à jour : 30 octobre 2026. Précisions sur iPhone/iPad, les préférences locales, les sauvegardes système, les fichiers temporaires et l’hébergement du site.
+Dernière mise à jour : 27 décembre 2026. Ajout d’une précision sur l’achat unique Pro en option et le paiement traité par Apple.
 
 ### Ce que nous collectons
 
@@ -1238,7 +1238,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/fr/privacy/#childr
 
 ### Tiers et serveurs
 
-L’app ne contient aucun SDK tiers exécuté à l’usage et ne contacte pas de serveur métier du développeur. Vision traite les images sur l’appareil. Le site est hébergé par GitHub Pages ; GitHub peut traiter les adresses IP et les journaux de requêtes de base nécessaires à l’hébergement. Le site lui-même n’utilise ni scripts d’analyse, de publicité ou de suivi, ni formulaires ou cookies. Les fournisseurs de messagerie concernés traitent les e-mails.
+L’app ne contient aucun SDK tiers exécuté à l’usage et ne contacte pas de serveur métier du développeur. Vision traite les images sur l’appareil. Le site est hébergé par GitHub Pages ; GitHub peut traiter les adresses IP et les journaux de requêtes de base nécessaires à l’hébergement. Le site lui-même n’utilise ni scripts d’analyse, de publicité ou de suivi, ni formulaires ou cookies. Les fournisseurs de messagerie concernés traitent les e-mails. Pro — Achat unique · Pas un abonnement. Le paiement est géré par Apple. Nous ne recevons jamais vos données de paiement.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/fr/privacy/#third
 
@@ -1331,7 +1331,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/de/#faq-12
 
 ### Ist die App kostenlos?
 
-Ja. Fuse Beads ist im App Store kostenlos. Es gibt keine In-App-Käufe, Abos oder Konten. Öffnen und loslegen.
+Ja. Fuse Beads ist im App Store kostenlos. Mit einem optionalen Einmalkauf schaltest du Pro dauerhaft frei – kein Abo, kein Konto. Öffnen und loslegen.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/de/#faq-13
 
@@ -1367,7 +1367,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/de/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/de/privacy/
 
-Zuletzt aktualisiert: 30. Oktober 2026. Ergänzt wurden iPhone/iPad, lokale Einstellungen, Systemsicherungen, temporäre Dateien und Website-Hosting.
+Zuletzt aktualisiert: 27. Dezember 2026. Ergänzt einen Hinweis, dass der optionale einmalige Pro-Kauf und die Zahlung von Apple abgewickelt werden.
 
 ### Was wir erheben
 
@@ -1407,7 +1407,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/de/privacy/#childr
 
 ### Dritte und Server
 
-Die App enthält kein Laufzeit-SDK Dritter und kontaktiert kein Entwickler-Backend. Vision verarbeitet Bilder auf dem Gerät. Die Website liegt bei GitHub Pages; GitHub kann IP-Adressen und grundlegende Anfrageprotokolle für den Hostingbetrieb verarbeiten. Die Website selbst verwendet keine Analyse-, Werbe- oder Tracking-Skripte und keine Formulare oder Cookies. E-Mail wird von den beteiligten Mailanbietern verarbeitet.
+Die App enthält kein Laufzeit-SDK Dritter und kontaktiert kein Entwickler-Backend. Vision verarbeitet Bilder auf dem Gerät. Die Website liegt bei GitHub Pages; GitHub kann IP-Adressen und grundlegende Anfrageprotokolle für den Hostingbetrieb verarbeiten. Die Website selbst verwendet keine Analyse-, Werbe- oder Tracking-Skripte und keine Formulare oder Cookies. E-Mail wird von den beteiligten Mailanbietern verarbeitet. Pro — Einmalkauf · Kein Abonnement. Die Zahlung wird von Apple abgewickelt. Wir erhalten niemals deine Zahlungsdaten.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/de/privacy/#third
 
@@ -1500,7 +1500,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/pt-BR/#faq-12
 
 ### O app é grátis?
 
-Sim. Grátis na App Store, sem compras, assinaturas ou contas. Abra e comece.
+Sim. O Fuse Beads é grátis na App Store. Uma compra única opcional desbloqueia o Pro para sempre, sem assinatura nem conta. Abra e comece.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/pt-BR/#faq-13
 
@@ -1536,7 +1536,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/pt-BR/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/pt-BR/privacy/
 
-Última atualização: 30 de outubro de 2026. Esclarecimentos sobre iPhone/iPad, preferências locais, backups do sistema, arquivos temporários e hospedagem do site.
+Última atualização: 27 de dezembro de 2026. Acrescenta que a compra única opcional do Pro e o pagamento são processados pela Apple.
 
 ### O que coletamos
 
@@ -1576,7 +1576,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/pt-BR/privacy/#chi
 
 ### Terceiros e servidores
 
-O app não contém SDK de terceiros em execução nem acessa um servidor do desenvolvedor. O Vision processa as imagens no aparelho. O site é hospedado no GitHub Pages; o GitHub pode tratar endereços IP e registros básicos de solicitações para operar a hospedagem. O site não usa scripts de análise, anúncios ou rastreamento, formulários ou cookies. Os provedores de e-mail envolvidos processam as mensagens.
+O app não contém SDK de terceiros em execução nem acessa um servidor do desenvolvedor. O Vision processa as imagens no aparelho. O site é hospedado no GitHub Pages; o GitHub pode tratar endereços IP e registros básicos de solicitações para operar a hospedagem. O site não usa scripts de análise, anúncios ou rastreamento, formulários ou cookies. Os provedores de e-mail envolvidos processam as mensagens. Pro — Compra única · Não é assinatura. O pagamento é processado pela Apple. Nunca recebemos seus dados de pagamento.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/pt-BR/privacy/#third
 
@@ -1669,7 +1669,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/it/#faq-12
 
 ### L’app è gratis?
 
-Sì. Gratis sull’App Store, senza acquisti, abbonamenti o account. Aprila e inizia.
+Sì. Fuse Beads è gratuita sull’App Store. Un acquisto unico opzionale sblocca Pro per sempre, senza abbonamento né account. Aprila e inizia.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/it/#faq-13
 
@@ -1705,7 +1705,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/it/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/it/privacy/
 
-Ultimo aggiornamento: 30 ottobre 2026. Precisazioni su iPhone/iPad, preferenze locali, backup di sistema, file temporanei e hosting del sito.
+Ultimo aggiornamento: 27 dicembre 2026. Aggiunta una nota sul fatto che l’acquisto unico opzionale di Pro e il pagamento sono gestiti da Apple.
 
 ### Cosa raccogliamo
 
@@ -1745,7 +1745,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/it/privacy/#childr
 
 ### Terze parti e server
 
-L’app non include SDK di terzi in esecuzione e non contatta un server dello sviluppatore. Vision elabora le immagini sul dispositivo. Il sito è ospitato da GitHub Pages; GitHub può trattare indirizzi IP e registri essenziali delle richieste per il servizio di hosting. Il sito non usa script di analisi, pubblicità o tracciamento, moduli o cookie. I fornitori di posta coinvolti elaborano le e-mail.
+L’app non include SDK di terzi in esecuzione e non contatta un server dello sviluppatore. Vision elabora le immagini sul dispositivo. Il sito è ospitato da GitHub Pages; GitHub può trattare indirizzi IP e registri essenziali delle richieste per il servizio di hosting. Il sito non usa script di analisi, pubblicità o tracciamento, moduli o cookie. I fornitori di posta coinvolti elaborano le e-mail. Pro — Acquisto unico · Non è un abbonamento. Il pagamento è gestito da Apple. Non riceviamo mai i tuoi dati di pagamento.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/it/privacy/#third
 
@@ -1838,7 +1838,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/ru/#faq-12
 
 ### Приложение бесплатное?
 
-Да. Бесплатно в App Store, без покупок, подписок и аккаунтов. Откройте и начинайте.
+Да. Fuse Beads бесплатно скачивается в App Store. Необязательная разовая покупка навсегда открывает Pro — без подписки и аккаунта. Откройте и начинайте.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/ru/#faq-13
 
@@ -1874,7 +1874,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/ru/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/ru/privacy/
 
-Последнее обновление: 30 октября 2026 года. Уточнены iPhone/iPad, локальные настройки, системные резервные копии, временные файлы и хостинг сайта.
+Обновлено: 27 декабря 2026 г. Добавлено уточнение, что необязательная разовая покупка Pro и оплата обрабатываются Apple.
 
 ### Что мы собираем
 
@@ -1914,7 +1914,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/ru/privacy/#childr
 
 ### Третьи стороны и серверы
 
-В приложении нет сторонних SDK времени выполнения и обращений к серверу разработчика. Vision обрабатывает изображения на устройстве. Сайт размещён на GitHub Pages; GitHub может обрабатывать IP-адреса и основные журналы запросов для работы хостинга. Сам сайт не использует скрипты аналитики, рекламы или отслеживания, формы и cookie. Письма обрабатывают соответствующие почтовые провайдеры.
+В приложении нет сторонних SDK времени выполнения и обращений к серверу разработчика. Vision обрабатывает изображения на устройстве. Сайт размещён на GitHub Pages; GitHub может обрабатывать IP-адреса и основные журналы запросов для работы хостинга. Сам сайт не использует скрипты аналитики, рекламы или отслеживания, формы и cookie. Письма обрабатывают соответствующие почтовые провайдеры. Pro — Разовая покупка · Не подписка. Оплату обрабатывает Apple. Мы не получаем ваши платежные данные.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/ru/privacy/#third
 
@@ -2007,7 +2007,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/ar/#faq-12
 
 ### هل التطبيق مجاني؟
 
-نعم. مجاني على App Store بلا مشتريات داخل التطبيق ولا اشتراك ولا حساب. افتحه وابدأ.
+نعم. يمكن تنزيل بيد تايم مجانًا على App Store. شراء اختياري لمرة واحدة يفتح Pro دائمًا، بلا اشتراك ولا حساب. افتحه وابدأ.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/ar/#faq-13
 
@@ -2043,7 +2043,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/ar/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/ar/privacy/
 
-آخر تحديث: 30 أكتوبر 2026. توضيح دعم iPhone وiPad وتفضيلات الإنشاء والملفات المؤقتة ونسخ النظام واستضافة الموقع ودعم البريد.
+آخر تحديث: 27 ديسمبر 2026. تمت إضافة ملاحظة بأن شراء Pro الاختياري لمرة واحدة والدفع تتم معالجتهما عبر Apple.
 
 ### ماذا نجمع
 
@@ -2083,7 +2083,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/ar/privacy/#childr
 
 ### أطراف ثالثة وخوادم
 
-لا يتضمن التطبيق حزم تشغيل لطرف ثالث ولا يتصل بخادم المطوّر. تُنفذ إزالة الخلفية عبر Apple Vision على الجهاز. يستضيف GitHub Pages الموقع، وقد يعالج المزوّد عناوين IP وسجلات الطلبات الأساسية لتقديم الصفحات وفق بيان خصوصيته. لا يضيف الموقع تحليلات أو نصوص إعلانات. يتولى مزوّدو البريد المعنيون معالجة رسائل الدعم.
+لا يتضمن التطبيق حزم تشغيل لطرف ثالث ولا يتصل بخادم المطوّر. تُنفذ إزالة الخلفية عبر Apple Vision على الجهاز. يستضيف GitHub Pages الموقع، وقد يعالج المزوّد عناوين IP وسجلات الطلبات الأساسية لتقديم الصفحات وفق بيان خصوصيته. لا يضيف الموقع تحليلات أو نصوص إعلانات. يتولى مزوّدو البريد المعنيون معالجة رسائل الدعم. Pro — شراء لمرة واحدة · ليس اشتراكًا. تتولى Apple الدفع. لا نتلقى بيانات الدفع الخاصة بك أبدًا.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/ar/privacy/#third
 
@@ -2176,7 +2176,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/hi/#faq-12
 
 ### क्या ऐप मुफ़्त है?
 
-हाँ. App Store पर मुफ़्त, बिना इन-ऐप खरीद, सदस्यता या खाते. खोलें और शुरू करें.
+हाँ. बीड टाइम App Store से मुफ़्त डाउनलोड होता है. वैकल्पिक एक बार की खरीद से Pro हमेशा के लिए खुल जाता है — न सदस्यता, न खाता. खोलें और शुरू करें.
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/hi/#faq-13
 
@@ -2212,7 +2212,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/hi/#faq-18
 
 Privacy: https://weizhichao1027-collab.github.io/beadtime-site/hi/privacy/
 
-अंतिम अपडेट: 30 अक्टूबर 2026. iPhone और iPad, जनरेशन प्राथमिकताएँ, अस्थायी निर्यात, सिस्टम बैकअप, वेबसाइट होस्टिंग और ईमेल सहायता स्पष्ट की गई है.
+अंतिम अपडेट: 27 दिसंबर 2026. Pro की वैकल्पिक एक बार की खरीद और भुगतान Apple द्वारा संभालने का नोट जोड़ा गया।
 
 ### हम क्या जोड़ते हैं
 
@@ -2252,7 +2252,7 @@ Source: https://weizhichao1027-collab.github.io/beadtime-site/hi/privacy/#childr
 
 ### तीसरे पक्ष और सर्वर
 
-ऐप में तीसरे पक्ष का रनटाइम SDK नहीं है और यह डेवलपर सर्वर से नहीं जुड़ता. बैकग्राउंड हटाना डिवाइस पर Apple Vision से होता है. वेबसाइट GitHub Pages पर होस्ट है; प्रदाता पेज देने के लिए IP पते और मूल अनुरोध लॉग अपनी गोपनीयता सूचना के अनुसार संसाधित कर सकता है. वेबसाइट अपने एनालिटिक्स या विज्ञापन स्क्रिप्ट नहीं जोड़ती. संबंधित ईमेल प्रदाता सहायता संदेश सँभालते हैं.
+ऐप में तीसरे पक्ष का रनटाइम SDK नहीं है और यह डेवलपर सर्वर से नहीं जुड़ता. बैकग्राउंड हटाना डिवाइस पर Apple Vision से होता है. वेबसाइट GitHub Pages पर होस्ट है; प्रदाता पेज देने के लिए IP पते और मूल अनुरोध लॉग अपनी गोपनीयता सूचना के अनुसार संसाधित कर सकता है. वेबसाइट अपने एनालिटिक्स या विज्ञापन स्क्रिप्ट नहीं जोड़ती. संबंधित ईमेल प्रदाता सहायता संदेश सँभालते हैं. Pro — एक बार की खरीद · सदस्यता नहीं. भुगतान Apple संभालता है। हमें आपकी भुगतान जानकारी कभी नहीं मिलती।
 
 Source: https://weizhichao1027-collab.github.io/beadtime-site/hi/privacy/#third
 

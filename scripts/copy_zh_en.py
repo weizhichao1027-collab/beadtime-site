@@ -30,7 +30,7 @@ ZH = {
         "cta_how": "看制作流程",
         "meta1": "无需账号",
         "meta2": "iOS / iPadOS 17 或更新",
-        "meta3": "免费，无内购",
+        "meta3": "免费下载，Pro 一次买断",
         "def_title": "这是什么应用",
         "def_body": "拼豆时光是上海岐山文化传播有限公司开发的 iPhone 和 iPad 应用，英文商店名为 Fuse Beads: Pattern Maker，Apple ID 6799906107，Bundle ID 为 com.weizhichao.beadday。它把相册或相机里的照片转成可对照实物豆板制作的图纸，也提供 24 款原创内置图案。生成、编辑、材料统计、跟拼和备份都在设备本地完成。应用不收集数据，不连接开发者服务器，也没有广告或分析 SDK。",
         "story_title": "先完成一张能烫出来的图纸",
@@ -98,7 +98,7 @@ ZH = {
         "g4_body": "从工作区或项目菜单导出带行列坐标的 PNG 或 PDF。58×58 等大图会带 20×20 分区页。换机或卸载前，到「我的 → 设置与隐私」导出 JSON 备份。卸载会删除沙盒里的全部图纸。",
         "faq_title": "常见问题",
         "download_title": "到哪里下载",
-        "download_body": "拼豆时光已在 App Store 上架，支持 iPhone 和 iPad，要求 iOS / iPadOS 17 或更新。免费，无内购和订阅。具体可用地区以你所在地区的 App Store 为准。",
+        "download_body": "拼豆时光已在 App Store 上架，支持 iPhone 和 iPad，要求 iOS / iPadOS 17 或更新。免费下载，可选一次买断 Pro（不是订阅）。具体可用地区以你所在地区的 App Store 为准。",
         "faqs": [
             ("照片会不会被上传？", "不会。你通过系统照片选择器、相机或文件提供的图片，只在设备上生成图纸。智能背景移除使用 Apple Vision 在本机工作，照片和遮罩都不会发送到服务器。"),
             ("为什么生成结果和我想的不一样？", "结果受原图清晰度、裁切、板尺寸、颜色上限和细节模式影响。默认高质量路径是 40×40、16 色。可先看实时预览，生成后在确认页对比原图，或返回继续调参。保存后也能用原图重新生成。"),
@@ -112,7 +112,7 @@ ZH = {
             ("支持哪些语言？", "英语、简体中文、繁体中文、日语、韩语、西班牙语、法语、德语、巴西葡萄牙语、意大利语、俄语、阿拉伯语（从右到左）和印地语。可跟随系统或在设置中固定。"),
             ("相机权限用来做什么？", "仅在你选择拍照生成图纸时使用。照片同样只在本机处理。应用不使用定位、麦克风、通讯录或跟踪权限。"),
             ("没有网络能用吗？", "能。核心功能完全离线。打开本支持站或发邮件才需要网络。应用本身不连接开发者服务器。"),
-            ("应用是免费的吗？", "是。拼豆时光在 App Store 免费提供，没有内购、订阅或账号。打开即可制作。"),
+            ("应用是免费的吗？", "是。拼豆时光可免费下载；进阶功能可一次性购买 Pro 永久解锁，不是订阅，也无需账号。打开即可制作。"),
             ("支持哪些设备？", "支持 iPhone 和 iPad，最低 iOS / iPadOS 17。支持横竖屏、小窗口和大字号。其他设备的兼容性请查看 App Store 的兼容性列表。"),
             ("开发者是谁？", "开发者是上海岐山文化传播有限公司（Shanghai Qishan Cultural Communication Co., Ltd.）。支持邮箱是 281916057@qq.com。"),
             ("相机或保存照片被拒绝怎么办？", "在系统设置中找到拼豆时光，按需要允许相机或添加照片，再回到应用重试。照片导入使用系统选择器，只需提供所选照片；也可以用文件导入。不要为排查权限问题卸载应用。"),
@@ -124,7 +124,7 @@ ZH = {
         "title": "隐私政策 · 拼豆时光",
         "description": "拼豆时光不收集数据。照片、图纸和进度只在 iPhone 和 iPad 本地处理与保存。无账号、广告、分析或云同步。",
         "lead": "本政策说明拼豆时光实际上如何处理数据。应用已在 App Store 上架。它不收集数据，也不把内容发到开发者服务器。",
-        "updated": "最近更新日期：2026年10月30日。本次补充 iPhone / iPad、生成偏好、临时导出文件、系统备份及网站托管与邮件支持的说明。",
+        "updated": '最近更新日期：2026年12月27日。本次补充 Pro 内购与付款由 Apple 处理的说明。',
         "toc_label": "本页目录",
         "toc": [
             ("#collect", "我们收集什么"),
@@ -170,7 +170,7 @@ ZH = {
             (
                 "third",
                 "第三方与服务端",
-                "App 没有第三方运行时 SDK，不连接开发者业务服务器。背景移除使用 Apple Vision 在设备上完成。公开网站托管于 GitHub Pages；提供页面服务时，托管方可能处理 IP 地址和基本请求日志等访问数据，具体依其隐私说明。网站自身不添加分析或广告脚本。邮件由相关邮箱服务商处理。",
+                "App 没有第三方运行时 SDK，不连接开发者业务服务器。背景移除使用 Apple Vision 在设备上完成。公开网站托管于 GitHub Pages；提供页面服务时，托管方可能处理 IP 地址和基本请求日志等访问数据，具体依其隐私说明。网站自身不添加分析或广告脚本。邮件由相关邮箱服务商处理。 Pro — 一次购买 · 不是订阅. 付款由 Apple 处理，开发者不会接触你的支付信息。",
             ),
             (
                 "contact",
@@ -220,7 +220,7 @@ EN = {
         "cta_how": "See the making loop",
         "meta1": "No account",
         "meta2": "iOS / iPadOS 17 or later",
-        "meta3": "Free, no in-app purchases",
+        "meta3": "Free download, one-time Pro purchase",
         "def_title": "What this app is",
         "def_body": "Fuse Beads: Pattern Maker is an iPhone and iPad app from Shanghai Qishan Cultural Communication Co., Ltd. The Chinese name is 拼豆时光. Apple ID 6799906107. Bundle ID com.weizhichao.beadday. It turns a photo from Photos, the camera, or Files into a pattern you can place on a physical pegboard, and it includes 24 original presets. Generation, editing, material counts, guided making, and backups stay on the device. The app does not collect data, does not contact a developer server, and includes no ads or analytics SDK.",
         "story_title": "A pattern you can iron",
@@ -288,7 +288,7 @@ EN = {
         "g4_body": "Export PNG or PDF with coordinates from the workspace or project menu. Large boards such as 58×58 include 20×20 section pages. Before you change phones or delete the app, export a JSON backup from Me → Settings and Privacy. Uninstalling deletes every pattern in the sandbox.",
         "faq_title": "Common questions",
         "download_title": "Where to download",
-        "download_body": "Fuse Beads is available on the App Store for iPhone and iPad with iOS / iPadOS 17 or later. Free, with no in-app purchases or subscriptions. Availability depends on your local App Store.",
+        "download_body": "Fuse Beads is available on the App Store for iPhone and iPad with iOS / iPadOS 17 or later. Free to download, with an optional one-time Pro purchase (not a subscription). Availability depends on your local App Store.",
         "faqs": [
             ("Are my photos uploaded?", "No. Photos you pick with the system picker, camera, or Files are processed only on the device. Smart background removal uses Apple Vision on the device. Photos and masks are not sent to a server."),
             ("Why does the pattern look off?", "Results depend on source sharpness, crop, board size, color limit, and detail mode. The usual quality path is 40×40 with 16 colors. Use the live preview, confirm against the original, or go back and retune. You can also regenerate from the original after saving."),
@@ -302,7 +302,7 @@ EN = {
             ("Which languages are included?", "English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Spanish, French, German, Brazilian Portuguese, Italian, Russian, Arabic (right to left), and Hindi. Follow the system or lock a language in Settings."),
             ("Why does the app ask for the camera?", "Only when you choose to take a photo for a pattern. That photo is also processed on the device. The app does not use location, microphone, contacts, or tracking."),
             ("Does it work without a network?", "Yes. Core making is fully offline. You only need a network to open this site or send email. The app does not contact a developer server."),
-            ("Is the app free?", "Yes. Fuse Beads is free on the App Store. There are no in-app purchases, subscriptions, or accounts. Open it and start a board."),
+            ("Is the app free?", "Yes. Fuse Beads is free to download. An optional one-time Pro purchase unlocks advanced features permanently — no subscription and no account required. Open it and start a board."),
             ("Which devices are supported?", "iPhone and iPad with iOS / iPadOS 17 or later. Layouts support portrait, landscape, smaller windows, and larger text. Check the App Store compatibility list for other devices."),
             ("Who makes Fuse Beads?", "Shanghai Qishan Cultural Communication Co., Ltd. The Chinese name of the company is 上海岐山文化传播有限公司. Support email: 281916057@qq.com."),
             ("What if camera or photo saving access is denied?", "Find Fuse Beads in system Settings, allow Camera or add-only Photos access as needed, then retry. Photo import uses the system picker for only the photos you select; Files is another option. Keep the app installed while resolving permissions."),
@@ -314,7 +314,7 @@ EN = {
         "title": "Privacy Policy · Fuse Beads",
         "description": "Fuse Beads does not collect data. Photos, patterns, and progress stay on your iPhone and iPad. No account, ads, analytics, or cloud sync.",
         "lead": "This policy describes what Fuse Beads actually does with data. The app is on the App Store. It does not collect data and does not send your content to a developer server.",
-        "updated": "Last updated: 30 October 2026. Clarifies iPhone / iPad support, saved generation preferences, temporary exports, system backups, website hosting, and email support.",
+        "updated": 'Last updated: 27 December 2026. Adds a note that the optional one-time Pro purchase and payment are handled by Apple.',
         "toc_label": "On this page",
         "toc": [
             ("#collect", "What we collect"),
@@ -360,7 +360,7 @@ EN = {
             (
                 "third",
                 "Third parties and servers",
-                "The app has no third-party runtime SDK and does not contact a developer backend. Background removal uses Apple Vision on the device. GitHub Pages hosts this website; its provider may process IP addresses and basic request logs to serve pages, under its own privacy statement. The website adds no analytics or ad scripts. Relevant email providers process support messages.",
+                "The app has no third-party runtime SDK and does not contact a developer backend. Background removal uses Apple Vision on the device. GitHub Pages hosts this website; its provider may process IP addresses and basic request logs to serve pages, under its own privacy statement. The website adds no analytics or ad scripts. Relevant email providers process support messages. Pro — One-time purchase · Not a subscription. Payment is handled by Apple. We never receive your payment details.",
             ),
             (
                 "contact",

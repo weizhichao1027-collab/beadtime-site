@@ -2,9 +2,9 @@
 
 > Offline iPhone and iPad app that turns a photo into an ironable fuse-bead pattern. Available on the App Store. Free. No account. The developer does not collect data from the app.
 
-Updated: 2026-10-30. Current released version: 1.1.2 (App Store Connect verified 2026-10-30, READY_FOR_SALE, Build 8).
+Updated: 2026-12-27. Current released version: 1.1.2 (App Store Connect verified 2026-10-30, READY_FOR_SALE, Build 8).
 
-The Chinese product name is 拼豆时光. The English App Store name is Fuse Beads: Pattern Maker. Developer: Shanghai Qishan Cultural Communication Co., Ltd. (上海岐山文化传播有限公司). Apple ID 6799906107. Bundle ID `com.weizhichao.beadday`. iPhone and iPad, iOS / iPadOS 17 or later. Free, no in-app purchases or subscriptions. Local availability follows the App Store listing.
+The Chinese product name is 拼豆时光. The English App Store name is Fuse Beads: Pattern Maker. Developer: Shanghai Qishan Cultural Communication Co., Ltd. (上海岐山文化传播有限公司). Apple ID 6799906107. Bundle ID `com.weizhichao.beadday`. iPhone and iPad, iOS / iPadOS 17 or later. Free to download with an optional one-time Pro purchase (not a subscription). Local availability follows the App Store listing.
 
 ## Primary pages
 
